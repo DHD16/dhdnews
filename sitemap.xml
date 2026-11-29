@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://dhd16.github.io/dhdnews/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -103,6 +103,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://dhd16.github.io/dhdnews/noticia/la-promesa-avance-semana-30-noviembre-4-diciembre.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://dhd16.github.io/dhdnews/noticia/laliga-jornada-14-horarios-television.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
@@ -133,8 +139,26 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://dhd16.github.io/dhdnews/noticia/peter-gabriel-o-i-nuevo-disco.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://dhd16.github.io/dhdnews/noticia/playacoco-migajero.html</loc>
     <lastmod>2026-11-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dhd16.github.io/dhdnews/noticia/ps-plus-diciembre-2026-juegos-noviembre-ultimo-dia.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dhd16.github.io/dhdnews/noticia/real-madrid-alaves-1-2-deportivo-barcelona-hoy.html</loc>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -165,6 +189,12 @@
   <url>
     <loc>https://dhd16.github.io/dhdnews/noticia/the-jacksons-maspalomas.html</loc>
     <lastmod>2026-11-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dhd16.github.io/dhdnews/noticia/ultraligera-lapsus-tour-2027-entradas.html</loc>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
