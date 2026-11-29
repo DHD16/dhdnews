@@ -5,6 +5,8 @@ Lee news.json y crea en contenido/AAAA-MM-DD/:
   story-ultima-1.png, story-ultima-2.png  (formato ÚLTIMAS NOTICIAS, noticias 1 y 2)
   reel.mp4 (solo con --reel)
 Uso: python3 generador/redes.py [ruta_news.json] [fecha AAAA-MM-DD | -] [--reel]
+Homenajes: en news.json añade a la noticia "tono": "dorado" (opcional "etiqueta": "HOMENAJE",
+"numero": "10") y sus imágenes salen en dorado (sin foto genérica de stock).
 """
 import json, os, sys, math, subprocess, shutil, tempfile, datetime
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
@@ -22,6 +24,35 @@ CATS = {
     "tele":     ("TELEVISIÓN", (59, 130, 246)),
     "gossip":   ("GOSSIP",     (245, 158, 11)),
 }
+# Tono dorado para homenajes: en news.json, añade "tono": "dorado" a la noticia.
+GOLD = (232, 182, 54)
+
+def dorado(n):
+    return isinstance(n, dict) and n.get("tono") == "dorado"
+
+def catcol(n):
+    if dorado(n):
+        return (n.get("etiqueta") or "HOMENAJE").upper(), GOLD
+    return CATS.get(n["cat"], ("NOTICIA", PINK))
+
+def gold_bg(w, h, numero="10"):
+    """Fondo dorado (degradado + brillo + número grande) para homenajes sin foto."""
+    img = Image.new("RGB", (w, h), (40, 28, 8)); d = ImageDraw.Draw(img)
+    for y in range(h):
+        t = y / max(1, h - 1)
+        c = tuple(int(a + (b - a) * t) for a, b in zip((214, 160, 40), (52, 36, 10)))
+        d.line([(0, y), (w, y)], fill=c)
+    glow = Image.new("RGB", (w, h), (0, 0, 0))
+    ImageDraw.Draw(glow).ellipse((w*0.35, -h*0.3, w*1.3, h*0.6), fill=(255, 226, 140))
+    img = Image.blend(img, glow.filter(ImageFilter.GaussianBlur(max(40, w//6))), 0.35)
+    d = ImageDraw.Draw(img, "RGBA")
+    for x in range(-h, w, 46):
+        d.line([(x, h), (x + h, 0)], fill=(255, 255, 255, 14), width=3)
+    if numero:
+        f = font("anton", int(h * 0.75))
+        d.text((w - d.textlength(numero, font=f) - w*0.04, -h*0.08), numero, font=f, fill=(255, 240, 190, 60 if w < W else 30))
+    return img
+
 MESES = ["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"]
 DIAS = ["lunes","martes","miércoles","jueves","viernes","sábado","domingo"]
 
@@ -114,7 +145,7 @@ def story_lista(news, fecha, desde, titulo, cta):
     d.text(((W-d.textlength(ftxt, font=fd))/2, 585), ftxt, font=fd, fill=CYAN)
     y = 670
     for i, n in enumerate(news[desde:desde+5], start=desde+1):
-        lab, col = CATS.get(n["cat"], ("NOTICIA", PINK))
+        lab, col = catcol(n)
         d.rounded_rectangle((70, y, W-70, y+190), radius=34, fill=(20, 20, 28, 225), outline=(255, 255, 255, 30), width=2)
         d.rounded_rectangle((70, y, 82, y+190), radius=6, fill=col)
         d.text((108, y+28), str(i), font=font("anton", 110), fill=col)
@@ -205,14 +236,17 @@ def story_top5(news, fecha):
     d.text(((W-d.textlength(ftxt, font=fd))/2, 585), ftxt, font=fd, fill=CYAN)
     y = 650
     for i, n in enumerate(news[:5], start=1):
-        lab, col = CATS.get(n["cat"], ("NOTICIA", PINK))
-        d.rounded_rectangle((70, y, W-70, y+180), radius=34, fill=(20, 20, 28, 225), outline=(255, 255, 255, 30), width=2)
+        lab, col = catcol(n)
+        if dorado(n):
+            d.rounded_rectangle((70, y, W-70, y+180), radius=34, fill=(46, 36, 14, 235), outline=GOLD + (255,), width=4)
+        else:
+            d.rounded_rectangle((70, y, W-70, y+180), radius=34, fill=(20, 20, 28, 225), outline=(255, 255, 255, 30), width=2)
         d.rounded_rectangle((70, y, 82, y+180), radius=6, fill=col)
         d.text((108, y+24), str(i), font=font("anton", 106), fill=col)
         tx = 108 + 120
         d.text((tx, y+24), lab, font=font("black", 24), fill=col)
         kw = (n.get("kw") or n["title"].split(":")[0]).upper()
-        d.text((tx, y+52), kw, font=fit(d, kw, "anton", W-70-tx-30, 64, 40), fill="white")
+        d.text((tx, y+52), kw, font=fit(d, kw, "anton", W-70-tx-30, 64, 40), fill=GOLD if dorado(n) else "white")
         sub = wrap(d, n["title"], font("semi", 27), W-70-tx-30)
         if sub: d.text((tx, y+128), sub[0] + ("…" if len(sub) > 1 else ""), font=font("semi", 27), fill=(200, 200, 215))
         y += 194
@@ -220,7 +254,7 @@ def story_top5(news, fecha):
     return img
 
 def story_ultima(n, fecha):
-    lab, col = CATS.get(n["cat"], ("NOTICIA", PINK))
+    lab, col = catcol(n)
     img = background(col); d = ImageDraw.Draw(img, "RGBA")
     bug(img, W/2, 190, 0.9)
     # rótulo ÚLTIMA HORA
@@ -257,6 +291,8 @@ def photo_for(news, idx):
     n = news[idx]
     if n.get("img") and os.path.exists(os.path.join(ROOT, n["img"])):
         return os.path.join(ROOT, n["img"])
+    if dorado(n):
+        return None  # homenaje sin foto propia: fondo dorado
     k = sum(1 for m in news[:idx] if m["cat"] == n["cat"])
     folder = os.path.join(ROOT, "fotos", n["cat"])
     files = sorted(f for f in os.listdir(folder) if f.endswith(".jpg")) if os.path.isdir(folder) else []
@@ -278,21 +314,24 @@ def mini_bug(img, x, y, size=34):
     img.paste(lay, (int(x - lay.width), y), lay)
 
 def story_card(news, idx, fecha, mention=None, cta="LEE LA NOTICIA", credit=None):
-    n = news[idx]; lab, col = CATS.get(n["cat"], ("NOTICIA", PINK))
+    n = news[idx]; lab, col = catcol(n)
     img = Image.new("RGB", (W, H), BG)
     glow = Image.new("RGB", (W, H), BG); ImageDraw.Draw(glow).ellipse((W*0.3, -H*0.2, W*1.5, H*0.35), fill=col)
     img = Image.blend(img, glow.filter(ImageFilter.GaussianBlur(240)), 0.55)
     d = ImageDraw.Draw(img, "RGBA")
     bug(img, W/2, 110, 0.8)
     fh = font("anton", 78); t = "ÚLTIMAS NOTICIAS"
-    d.text((60, 325), t, font=fh, fill="white")
+    d.text((60, 325), t, font=fh, fill=GOLD if dorado(n) else "white")
     tw = d.textlength(t, font=fh); d.rectangle((60+tw+24, 372, W-60, 376), fill=(255, 255, 255, 70))
     X0, X1, Y0, PH, Y1 = 50, W-50, 450, 540, 1590
     CW = X1-X0
-    d.rounded_rectangle((X0, Y0, X1, Y1), radius=44, fill=(22, 22, 31), outline=(255, 255, 255, 28), width=2)
+    if dorado(n):
+        d.rounded_rectangle((X0, Y0, X1, Y1), radius=44, fill=(34, 28, 16), outline=GOLD, width=5)
+    else:
+        d.rounded_rectangle((X0, Y0, X1, Y1), radius=44, fill=(22, 22, 31), outline=(255, 255, 255, 28), width=2)
     # foto
     ph = photo_for(news, idx)
-    pic = cover(Image.open(ph).convert("RGB"), CW, PH) if ph else Image.new("RGB", (CW, PH), col)
+    pic = cover(Image.open(ph).convert("RGB"), CW, PH) if ph else (gold_bg(CW, PH, n.get("numero", "10")) if dorado(n) else Image.new("RGB", (CW, PH), col))
     tint = Image.new("RGBA", (CW, PH), (0, 0, 0, 0)); td = ImageDraw.Draw(tint)
     for yy in range(PH):
         a = int(235 * max(0, (yy - PH*0.35) / (PH*0.65)) ** 1.3)
@@ -327,7 +366,7 @@ def story_card(news, idx, fecha, mention=None, cta="LEE LA NOTICIA", credit=None
     y = Y0+PH+40
     fl = font("black", 30); lw = d.textlength(lab, font=fl)
     d.rounded_rectangle((X0+40, y, X0+40+lw+48, y+60), radius=14, fill=col)
-    d.text((X0+64, y+12), lab, font=fl, fill=BG if n["cat"] in ("tele", "gossip", "deportes") else "white")
+    d.text((X0+64, y+12), lab, font=fl, fill=BG if (dorado(n) or n["cat"] in ("tele", "gossip", "deportes")) else "white")
     y += 96
     ft = font("black", 60)
     for l in wrap(d, n["title"], ft, CW-80)[:3]:
@@ -343,7 +382,7 @@ def story_card(news, idx, fecha, mention=None, cta="LEE LA NOTICIA", credit=None
     d.line([(X0+40, Y1-110), (X1-40, Y1-110)], fill=(255, 255, 255, 40), width=2)
     d.text((X0+40, Y1-80), n.get("source", ""), font=font("semi", 32), fill=(160, 160, 180))
     go = "Leer noticia →"; fg = font("black", 32)
-    d.text((X1-40-d.textlength(go, font=fg), Y1-80), go, font=fg, fill=CYAN)
+    d.text((X1-40-d.textlength(go, font=fg), Y1-80), go, font=fg, fill=GOLD if dorado(n) else CYAN)
     cta_sticker(img, 1700, cta, "link en bio · dhd16.github.io/dhdnews")
     return img
 
@@ -355,7 +394,7 @@ TK_L, TK_R, TK_T, TK_B = 64, 930, 170, 1490
 
 def tk_photo_bg(news, idx, col, darken=0.62):
     ph = photo_for(news, idx)
-    img = cover(Image.open(ph).convert("RGB"), W, H) if ph else background(col)
+    img = cover(Image.open(ph).convert("RGB"), W, H) if ph else (gold_bg(W, H, news[idx].get("numero", "10")) if dorado(news[idx]) else background(col))
     ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); od = ImageDraw.Draw(ov)
     for yy in range(H):
         t = yy / H
@@ -379,7 +418,7 @@ def tk_swipe(d, y, label="DESLIZA"):
     d.text((TK_L + 30, y + 15), t, font=f, fill=BG)
 
 def tk_cover(news, fecha):
-    n = news[0]; lab, col = CATS.get(n["cat"], ("NOTICIA", PINK))
+    n = news[0]; lab, col = catcol(n)
     img = tk_photo_bg(news, 0, col, 0.55); d = ImageDraw.Draw(img, "RGBA")
     bug(img, TK_L, TK_T + 10, 0.62, center=False)
     y = 470
@@ -405,7 +444,7 @@ def tk_cover(news, fecha):
     return img
 
 def tk_news(news, idx, total):
-    n = news[idx]; lab, col = CATS.get(n["cat"], ("NOTICIA", PINK))
+    n = news[idx]; lab, col = catcol(n)
     img = tk_photo_bg(news, idx, col, 0.45); d = ImageDraw.Draw(img, "RGBA")
     tk_counter(d, idx + 1, total, col)
     mini_bug(img, TK_R, TK_T + 4, 36); d = ImageDraw.Draw(img, "RGBA")
@@ -416,8 +455,10 @@ def tk_news(news, idx, total):
     chip(d, TK_L, y, lab, col, 32); y += 100
     kw = (n.get("kw") or n["title"].split(":")[0]).upper()
     fk = fit(d, kw, "anton", TK_R - TK_L, 170, 80)
+    if dorado(n):
+        d.rectangle((0, 0, W - 1, H - 1), outline=GOLD, width=14)
     for l in wrap(d, kw, fk, TK_R - TK_L)[:2]:
-        d.text((TK_L, y), l, font=fk, fill="white"); y += int(fk.size * 1.0)
+        d.text((TK_L, y), l, font=fk, fill=GOLD if dorado(n) else "white"); y += int(fk.size * 1.0)
     y += 60
     for l in wrap(d, n["title"], font("black", 50), TK_R - TK_L)[:3]:
         d.text((TK_L, y), l, font=font("black", 50), fill="white"); y += 64
@@ -449,7 +490,7 @@ def tk_outro(news, total):
         d.text((TK_L, y), "LOS 5 ARTÍCULOS COMPLETOS,", font=font("black", 36), fill=(200, 200, 215)); y += 54
         d.text((TK_L, y), "CON TODOS LOS DETALLES, EN LA WEB", font=font("black", 36), fill=(200, 200, 215)); y += 64
     for i, n in enumerate(news[5:10], start=6):
-        lab, col = CATS.get(n["cat"], ("NOTICIA", PINK))
+        lab, col = catcol(n)
         kw = (n.get("kw") or n["title"].split(":")[0]).upper()
         d.text((TK_L, y), f"{i}", font=font("anton", 58), fill=col)
         d.text((TK_L + 80, y), kw, font=fit(d, kw, "anton", TK_R - TK_L - 80, 58, 36), fill="white")
@@ -481,8 +522,8 @@ def tk_stamp(d, x, y, text, fill, fg=BG, size=40, angle_box=True):
     return w + 50
 
 def tk_game_cover(game, fecha, n_total):
-    n = game[0]; lab, col = CATS.get(n["cat"], ("NOTICIA", PINK))
-    img = tk_photo_bg(game, 0, PINK, 0.62); d = ImageDraw.Draw(img, "RGBA")
+    n = game[0]; lab, col = catcol(n)
+    img = tk_photo_bg(game, 0, GOLD if dorado(n) else PINK, 0.62); d = ImageDraw.Draw(img, "RGBA")
     bug(img, TK_L, TK_T + 10, 0.62, center=False)
     y = 440
     fd = font("black", 34); ftxt = "JUEGO DEL DÍA · " + fecha_txt(fecha).upper()
@@ -498,7 +539,7 @@ def tk_game_cover(game, fecha, n_total):
     return img
 
 def tk_game_news(game, idx, total):
-    n = game[idx]; lab, col = CATS.get(n["cat"], ("NOTICIA", PINK))
+    n = game[idx]; lab, col = catcol(n)
     img = tk_photo_bg(game, idx, col, 0.45); d = ImageDraw.Draw(img, "RGBA")
     tk_counter(d, idx + 1, total, col)
     mini_bug(img, TK_R, TK_T + 4, 36); d = ImageDraw.Draw(img, "RGBA")
@@ -512,8 +553,10 @@ def tk_game_news(game, idx, total):
     chip(d, TK_L, y, lab, col, 32); y += 100
     kw = (n.get("kw") or n["title"].split(":")[0]).upper()
     fk = fit(d, kw, "anton", TK_R - TK_L, 170, 80)
+    if dorado(n):
+        d.rectangle((0, 0, W - 1, H - 1), outline=GOLD, width=14)
     for l in wrap(d, kw, fk, TK_R - TK_L)[:2]:
-        d.text((TK_L, y), l, font=fk, fill="white"); y += int(fk.size * 1.0)
+        d.text((TK_L, y), l, font=fk, fill=GOLD if dorado(n) else "white"); y += int(fk.size * 1.0)
     y += 60
     for l in wrap(d, n["title"], font("black", 50), TK_R - TK_L)[:3]:
         d.text((TK_L, y), l, font=font("black", 50), fill="white"); y += 64
@@ -544,7 +587,7 @@ def tk_game_vote(total):
     return img
 
 def tk_game_reveal(game, pos, por_que):
-    n = game[pos]; lab, col = CATS.get(n["cat"], ("NOTICIA", PINK))
+    n = game[pos]; lab, col = catcol(n)
     img = background(PINK); d = ImageDraw.Draw(img, "RGBA")
     mini_bug(img, TK_R, TK_T + 4, 36); d = ImageDraw.Draw(img, "RGBA")
     y = 280
@@ -594,7 +637,7 @@ def slide_intro(fecha):
     return img
 
 def slide_news(n, rank):
-    lab, col = CATS.get(n["cat"], ("NOTICIA", PINK))
+    lab, col = catcol(n)
     img = background(col); d = ImageDraw.Draw(img, "RGBA")
     d.text((W-80-d.textlength(str(rank), font=font("anton", 300)), 330), str(rank), font=font("anton", 300), fill=(255, 255, 255, 40))
     logo_c(img, 200, 1.3); d = ImageDraw.Draw(img, "RGBA")
