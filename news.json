@@ -1,7 +1,44 @@
 [
- {"cat":"musica","kw":"ROSALIA","title":"Rosalía, 'obra maestra de la década'","text":"Variety premia LUX en su gala Hitmakers de Los Ángeles. Dakota Johnson le entregó el trofeo y lo llamó «obra de arte irrepetible».","source":"DHDNEWS · Artículo propio","url":"articulo.html?id=rosalia-masterpiece-of-the-decade-variety-hitmakers","destacada":true,"gancho":"Rosalía triunfa en Hollywood"},
- {"cat":"tele","kw":"CAMPANADAS","title":"Pedroche y Chicote repiten en Nochevieja","text":"Atresmedia los confirma en Antena 3 y laSexta. En La 1 darán las uvas Silvia Abril, Manuel Carrasco y Jesús Vázquez.","source":"DHDNEWS · Artículo propio","url":"articulo.html?id=campanadas-2026-2027-pedroche-chicote-presentadores"},
- {"cat":"deportes","kw":"REAL MADRID","title":"Athletic-Real Madrid, hoy a las 16:15","text":"San Mamés recibe al Madrid en la jornada 15, con Bellingham de vuelta. TV: Movistar Plus+ LaLiga y Orange.","source":"DHDNEWS · Artículo propio","url":"articulo.html?id=athletic-real-madrid-hora-tv-alineaciones-san-mames"},
- {"cat":"musica","kw":"LUIS MIGUEL","title":"Luis Miguel vuelve con 'Mi gran amor'","text":"Su primera canción inédita en nueve años ya está en plataformas. Prepara más temas y una gira mundial en 2027.","source":"DHDNEWS · Artículo propio","url":"articulo.html?id=luis-miguel-mi-gran-amor-estreno"},
- {"cat":"gaming","kw":"PS PLUS","title":"Online gratis en PS5 y PS4: último día","text":"Sony abre el multijugador sin suscripción a PS Plus hasta la medianoche de este domingo. Solo necesitas cuenta de PSN.","source":"DHDNEWS · Artículo propio","url":"articulo.html?id=ps-plus-online-gratis-fin-de-semana-diciembre"}
+ {
+  "cat": "musica",
+  "kw": "BRUNO MARS",
+  "title": "Bruno Mars actuará en Barcelona en 2027",
+  "text": "Estadi Olímpic, 8 de agosto de 2027. Preventa el jueves 10 y venta general el viernes 11 a las 10:00.",
+  "source": "DHDNEWS · Artículo propio",
+  "url": "articulo.html?id=bruno-mars-barcelona-2027-entradas",
+  "destacada": true,
+  "gancho": "Bruno Mars viene a Barcelona en 2027"
+ },
+ {
+  "cat": "deportes",
+  "kw": "CHAMPIONS",
+  "title": "Barça-City y Arsenal-Madrid: horarios",
+  "text": "El Barça recibe al City el martes y el Madrid visita el Emirates el miércoles, ambos a las 21:00 en Movistar Plus+.",
+  "source": "DHDNEWS · Artículo propio",
+  "url": "articulo.html?id=champions-jornada-6-barcelona-city-arsenal-real-madrid-horarios"
+ },
+ {
+  "cat": "musica",
+  "kw": "ARIANA GRANDE",
+  "title": "Ariana Grande saca disco en directo el 12",
+  "text": "'the eternal sunshine tour live' llega con 23 canciones, un documental el día 11 y la película del concierto.",
+  "source": "DHDNEWS · Artículo propio",
+  "url": "articulo.html?id=ariana-grande-eternal-sunshine-tour-live-disco-documental"
+ },
+ {
+  "cat": "tele",
+  "kw": "AUDIENCIAS",
+  "title": "'El secreto' gana el domingo y GH VIP sube",
+  "text": "La serie de Antena 3 lidera con un 11,7 % y GH VIP 9 remonta al 10,2 % tras su mínimo.",
+  "source": "DHDNEWS · Artículo propio",
+  "url": "articulo.html?id=audiencias-domingo-6-diciembre-el-secreto-gh-vip-9"
+ },
+ {
+  "cat": "youtube",
+  "kw": "TWITCH",
+  "title": "Twitch tendrá nuevo CEO en enero",
+  "text": "Stephen Gillett, ex de Google y Discord, releva a Dan Clancy el 4 de enero de 2027.",
+  "source": "DHDNEWS · Artículo propio",
+  "url": "articulo.html?id=twitch-nuevo-ceo-stephen-gillett-dan-clancy"
+ }
 ]
