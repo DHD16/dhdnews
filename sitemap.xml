@@ -109,12 +109,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://dhd16.github.io/dhdnews/noticia/begona-vargas-estelar-primer-disco-el-hormiguero.html</loc>
-    <lastmod>2026-12-08</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://dhd16.github.io/dhdnews/noticia/belako-gira-2027-fechas-nuevo-disco.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
@@ -219,6 +213,12 @@
   <url>
     <loc>https://dhd16.github.io/dhdnews/noticia/gta-6-57-millones-copias-alinea.html</loc>
     <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dhd16.github.io/dhdnews/noticia/gta-6-banda-sonora-justice-original-score-11-diciembre.html</loc>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

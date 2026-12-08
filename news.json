@@ -1,7 +1,44 @@
 [
-{"cat":"musica","kw":"BENIDORM FEST","title":"Benidorm Fest: las 18 canciones, el jueves","text":"RTVE publica el jueves 10 a las 12:00 un adelanto de 15 segundos de cada candidata. Los temas completos llegan el 17.","source":"DHDNEWS · Artículo propio","url":"articulo.html?id=benidorm-fest-2027-canciones-adelantos-10-diciembre","destacada":true,"gancho":"Las 18 canciones suenan el jueves"},
-{"cat":"deportes","kw":"ATLETI BETIS","title":"Atlético 5-6 Betis: un partido histórico","text":"11 goles, dos remontadas y el 5-6 de Abde en el minuto 99. El Barça sigue líder con 45 puntos.","source":"DHDNEWS · Artículo propio","url":"articulo.html?id=atletico-betis-5-6-laliga-jornada-15-clasificacion"},
-{"cat":"gossip","kw":"MARIO CASAS","title":"Mario Casas y Blanca Suárez, en Netflix","text":"'En nombre de otro', el thriller de Oriol Paulo, se estrena el viernes 11. El miércoles, en El Hormiguero.","source":"DHDNEWS · Artículo propio","url":"articulo.html?id=en-nombre-de-otro-netflix-mario-casas-blanca-suarez"},
-{"cat":"musica","kw":"BEGOÑA VARGAS","title":"Begoña Vargas presenta su primer disco","text":"La actriz de 'Berlín' lleva 'Estelar' a El Hormiguero esta noche. El álbum sale el viernes 11.","source":"DHDNEWS · Artículo propio","url":"articulo.html?id=begona-vargas-estelar-primer-disco-el-hormiguero"},
-{"cat":"gaming","kw":"LAYTON","title":"Layton y A.O.T. 3 llegan esta semana","text":"Del 7 al 13 de diciembre: Profesor Layton, Attack on Titan 3, Path of Exile 2 1.0 y Riders Republic en Switch 2.","source":"DHDNEWS · Artículo propio","url":"articulo.html?id=lanzamientos-videojuegos-semana-7-13-diciembre-2026"}
+ {
+  "cat": "musica",
+  "kw": "BENIDORM FEST",
+  "title": "Benidorm Fest: las 18 canciones, el jueves",
+  "text": "RTVE publica el jueves 10 a las 12:00 un adelanto de 15 segundos de cada candidata. Los temas completos llegan el 17.",
+  "source": "DHDNEWS · Artículo propio",
+  "url": "articulo.html?id=benidorm-fest-2027-canciones-adelantos-10-diciembre",
+  "destacada": true,
+  "gancho": "Las 18 canciones suenan el jueves"
+ },
+ {
+  "cat": "deportes",
+  "kw": "ATLETI BETIS",
+  "title": "Atlético 5-6 Betis: un partido histórico",
+  "text": "11 goles, dos remontadas y el 5-6 de Abde en el minuto 99. El Barça sigue líder con 45 puntos.",
+  "source": "DHDNEWS · Artículo propio",
+  "url": "articulo.html?id=atletico-betis-5-6-laliga-jornada-15-clasificacion"
+ },
+ {
+  "cat": "gossip",
+  "kw": "MARIO CASAS",
+  "title": "Mario Casas y Blanca Suárez, en Netflix",
+  "text": "'En nombre de otro', el thriller de Oriol Paulo, se estrena el viernes 11. El miércoles, en El Hormiguero.",
+  "source": "DHDNEWS · Artículo propio",
+  "url": "articulo.html?id=en-nombre-de-otro-netflix-mario-casas-blanca-suarez"
+ },
+ {
+  "cat": "musica",
+  "kw": "GTA 6",
+  "title": "La banda sonora de GTA 6 sale el viernes",
+  "text": "Justice publica el 11 de diciembre 'Original Score': 30 temas en plataformas, CD doble y vinilo.",
+  "source": "DHDNEWS · Artículo propio",
+  "url": "articulo.html?id=gta-6-banda-sonora-justice-original-score-11-diciembre"
+ },
+ {
+  "cat": "gaming",
+  "kw": "LAYTON",
+  "title": "Layton y A.O.T. 3 llegan esta semana",
+  "text": "Del 7 al 13 de diciembre: Profesor Layton, Attack on Titan 3, Path of Exile 2 1.0 y Riders Republic en Switch 2.",
+  "source": "DHDNEWS · Artículo propio",
+  "url": "articulo.html?id=lanzamientos-videojuegos-semana-7-13-diciembre-2026"
+ }
 ]
