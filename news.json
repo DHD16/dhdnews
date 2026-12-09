@@ -1,44 +1,7 @@
 [
- {
-  "cat": "musica",
-  "kw": "BENIDORM FEST",
-  "title": "Benidorm Fest: las 18 canciones, el jueves",
-  "text": "RTVE publica el jueves 10 a las 12:00 un adelanto de 15 segundos de cada candidata. Los temas completos llegan el 17.",
-  "source": "DHDNEWS · Artículo propio",
-  "url": "articulo.html?id=benidorm-fest-2027-canciones-adelantos-10-diciembre",
-  "destacada": true,
-  "gancho": "Las 18 canciones suenan el jueves"
- },
- {
-  "cat": "deportes",
-  "kw": "ATLETI BETIS",
-  "title": "Atlético 5-6 Betis: un partido histórico",
-  "text": "11 goles, dos remontadas y el 5-6 de Abde en el minuto 99. El Barça sigue líder con 45 puntos.",
-  "source": "DHDNEWS · Artículo propio",
-  "url": "articulo.html?id=atletico-betis-5-6-laliga-jornada-15-clasificacion"
- },
- {
-  "cat": "gossip",
-  "kw": "MARIO CASAS",
-  "title": "Mario Casas y Blanca Suárez, en Netflix",
-  "text": "'En nombre de otro', el thriller de Oriol Paulo, se estrena el viernes 11. El miércoles, en El Hormiguero.",
-  "source": "DHDNEWS · Artículo propio",
-  "url": "articulo.html?id=en-nombre-de-otro-netflix-mario-casas-blanca-suarez"
- },
- {
-  "cat": "musica",
-  "kw": "GTA 6",
-  "title": "La banda sonora de GTA 6 sale el viernes",
-  "text": "Justice publica el 11 de diciembre 'Original Score': 30 temas en plataformas, CD doble y vinilo.",
-  "source": "DHDNEWS · Artículo propio",
-  "url": "articulo.html?id=gta-6-banda-sonora-justice-original-score-11-diciembre"
- },
- {
-  "cat": "gaming",
-  "kw": "LAYTON",
-  "title": "Layton y A.O.T. 3 llegan esta semana",
-  "text": "Del 7 al 13 de diciembre: Profesor Layton, Attack on Titan 3, Path of Exile 2 1.0 y Riders Republic en Switch 2.",
-  "source": "DHDNEWS · Artículo propio",
-  "url": "articulo.html?id=lanzamientos-videojuegos-semana-7-13-diciembre-2026"
- }
+ {"cat":"musica","kw":"BAD BUNNY","title":"Bad Bunny, Icono del Año 2026 de Time","text":"La revista elige por primera vez a un artista latino tras su Super Bowl en español y su Grammy a Álbum del Año.","source":"DHDNEWS · Artículo propio","url":"articulo.html?id=bad-bunny-icono-del-ano-time-2026","destacada":true,"gancho":"Time elige a Bad Bunny Icono de 2026"},
+ {"cat":"deportes","kw":"ARSENAL MADRID","title":"Arsenal-Real Madrid hoy a las 21:00","text":"El líder invicto visita el Emirates en Champions. El Barça ya ganó 2-1 al City y el Atleti juega en Eindhoven.","source":"DHDNEWS · Artículo propio","url":"articulo.html?id=arsenal-real-madrid-hora-tv-alineaciones-emirates"},
+ {"cat":"musica","kw":"GUITARRICA","title":"Guitarricadelafuente, doble nominado","text":"Opta a actor de reparto y a mejor canción con 'La nieve'. 'La bola negra' suma 7 nominaciones a los Globos de Oro.","source":"DHDNEWS · Artículo propio","url":"articulo.html?id=guitarricadelafuente-la-bola-negra-globos-de-oro-nominaciones"},
+ {"cat":"tele","kw":"HITSTER","title":"Hitster se estrena hoy en La 1","text":"Dani Martínez presenta tras La Revuelta el concurso musical: famosos, música en directo y hasta 10.000 euros.","source":"DHDNEWS · Artículo propio","url":"articulo.html?id=hitster-la-1-estreno-hoy-hora-invitados-actuaciones"},
+ {"cat":"gaming","kw":"PS WRAP-UP","title":"PlayStation Wrap-Up 2026, hoy a las 17:00","text":"Sony activa tu resumen del año en PS5 y PS4: horas jugadas, juegos favoritos, trofeos y un avatar de regalo.","source":"DHDNEWS · Artículo propio","url":"articulo.html?id=playstation-wrap-up-2026-como-ver-resumen-hora"}
 ]
