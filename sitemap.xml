@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://dhd16.github.io/dhdnews/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -51,6 +51,12 @@
   <url>
     <loc>https://dhd16.github.io/dhdnews/noticia/arkheron-estrenos-videojuegos-semana-gta-6.html</loc>
     <lastmod>2026-11-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dhd16.github.io/dhdnews/noticia/arsenal-real-madrid-2-4-mbappe-doblete-champions.html</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -129,6 +135,12 @@
   <url>
     <loc>https://dhd16.github.io/dhdnews/noticia/benidorm-fest-2027-canciones-adelantos-10-diciembre.html</loc>
     <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dhd16.github.io/dhdnews/noticia/benidorm-fest-2027-retrasa-adelantos-15-diciembre.html</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -249,6 +261,12 @@
   <url>
     <loc>https://dhd16.github.io/dhdnews/noticia/guitarricadelafuente-la-bola-negra-globos-de-oro-nominaciones.html</loc>
     <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dhd16.github.io/dhdnews/noticia/hitster-audiencia-estreno-la-1-dani-martinez.html</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -451,6 +469,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://dhd16.github.io/dhdnews/noticia/rosalia-popcast-new-york-times-lux-actuacion.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://dhd16.github.io/dhdnews/noticia/silksong-sea-of-sorrow-dlc-gratis-fecha.html</loc>
     <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
@@ -471,6 +495,12 @@
   <url>
     <loc>https://dhd16.github.io/dhdnews/noticia/the-game-awards-2026-hora-espana-nominados-goty.html</loc>
     <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dhd16.github.io/dhdnews/noticia/the-game-awards-2026-hoy-hora-espana-donde-ver.html</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
