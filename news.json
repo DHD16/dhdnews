@@ -1,7 +1,44 @@
 [
- {"cat":"musica","kw":"ROSALIA","title":"Rosalía canta 'Lux' en el New York Times","text":"Estrena hoy a las 15:00 la sección de actuaciones del Popcast, tras ser elegida la persona más estilosa de 2026 por el diario.","source":"DHDNEWS · Artículo propio","url":"articulo.html?id=rosalia-popcast-new-york-times-lux-actuacion","destacada":true,"gancho":"Rosalía canta Lux en el New York Times"},
- {"cat":"deportes","kw":"MADRID","title":"Arsenal 2-4 Real Madrid en el Emirates","text":"Doblete de Mbappé, goles de Diomande y Bellingham y pleno de 18 puntos en la Champions.","source":"DHDNEWS · Artículo propio","url":"articulo.html?id=arsenal-real-madrid-2-4-mbappe-doblete-champions"},
- {"cat":"gaming","kw":"GAME AWARDS","title":"The Game Awards 2026, esta noche","text":"La gala de los videojuegos empieza a las 2:00 en España, gratis en YouTube y Twitch. Seis juegos optan al GOTY.","source":"DHDNEWS · Artículo propio","url":"articulo.html?id=the-game-awards-2026-hoy-hora-espana-donde-ver"},
- {"cat":"musica","kw":"BENIDORM FEST","title":"Benidorm Fest retrasa sus adelantos","text":"Los fragmentos de las 18 canciones llegan el martes 15 a las 15:00. Las versiones completas, el jueves 17.","source":"DHDNEWS · Artículo propio","url":"articulo.html?id=benidorm-fest-2027-retrasa-adelantos-15-diciembre"},
- {"cat":"tele","kw":"HITSTER","title":"Hitster gana su estreno en La 1","text":"El concurso de Dani Martínez logra un 12,1 % y 871.000 espectadores y supera a 'La mesa' en cuota.","source":"DHDNEWS · Artículo propio","url":"articulo.html?id=hitster-audiencia-estreno-la-1-dani-martinez"}
+ {
+  "cat": "musica",
+  "kw": "SUPERSUBMARINA",
+  "title": "Supersubmarina vuelve el 2 de marzo",
+  "text": "Concierto único en el Movistar Arena con Dani Martín, Zahara o Arde Bogotá y disco homenaje que sale hoy. Entradas, el 16 de diciembre.",
+  "source": "DHDNEWS · Artículo propio",
+  "url": "articulo.html?id=supersubmarina-concierto-movistar-arena-2027-entradas",
+  "destacada": true,
+  "gancho": "Supersubmarina vuelve a los escenarios"
+ },
+ {
+  "cat": "gaming",
+  "kw": "GOTY 2026",
+  "title": "GTA 6 gana el GOTY y 8 premios",
+  "text": "Arrasa en The Game Awards 2026. Zelda, Phantom Blade Zero y The Witcher 4, también premiados.",
+  "source": "DHDNEWS · Artículo propio",
+  "url": "articulo.html?id=the-game-awards-2026-ganadores-gta-6-goty"
+ },
+ {
+  "cat": "musica",
+  "kw": "SHAKIRA",
+  "title": "Las giras que más facturaron en 2026",
+  "text": "Bad Bunny, segundo del mundo con 472 millones; Shakira y Karol G, en el top 10 de Billboard.",
+  "source": "DHDNEWS · Artículo propio",
+  "url": "articulo.html?id=giras-mas-taquilleras-2026-billboard-bad-bunny-shakira"
+ },
+ {
+  "cat": "tele",
+  "kw": "AUDIENCIAS",
+  "title": "Arguiñano dispara El Hormiguero",
+  "text": "15,2 % en el prime time del jueves. 'El perro andaluz' marca un 14 % en La 1 y GH VIP vuelve a perder.",
+  "source": "DHDNEWS · Artículo propio",
+  "url": "articulo.html?id=audiencias-jueves-10-diciembre-arguinano-hormiguero-perro-andaluz"
+ },
+ {
+  "cat": "deportes",
+  "kw": "LALIGA",
+  "title": "Jornada 16: horarios y TV",
+  "text": "Málaga-Barça el sábado a las 18:30 y Real Madrid-Osasuna el domingo a las 21:00.",
+  "source": "DHDNEWS · Artículo propio",
+  "url": "articulo.html?id=laliga-jornada-16-horarios-tv-malaga-barcelona-real-madrid"
+ }
 ]
