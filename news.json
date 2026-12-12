@@ -1,44 +1,44 @@
 [
  {
   "cat": "musica",
-  "kw": "SUPERSUBMARINA",
-  "title": "Supersubmarina vuelve el 2 de marzo",
-  "text": "Concierto único en el Movistar Arena con Dani Martín, Zahara o Arde Bogotá y disco homenaje que sale hoy. Entradas, el 16 de diciembre.",
+  "kw": "QUEVEDO",
+  "title": "Quevedo se va de gira por América",
+  "text": "El Baifo Tour LATAM 2027: 17 conciertos en 11 países, del 25 de abril en Montevideo al 5 de diciembre en Ciudad de México.",
   "source": "DHDNEWS · Artículo propio",
-  "url": "articulo.html?id=supersubmarina-concierto-movistar-arena-2027-entradas",
+  "url": "articulo.html?id=quevedo-el-baifo-tour-latinoamerica-2027-fechas",
   "destacada": true,
-  "gancho": "Supersubmarina vuelve a los escenarios"
- },
- {
-  "cat": "gaming",
-  "kw": "GOTY 2026",
-  "title": "GTA 6 gana el GOTY y 8 premios",
-  "text": "Arrasa en The Game Awards 2026. Zelda, Phantom Blade Zero y The Witcher 4, también premiados.",
-  "source": "DHDNEWS · Artículo propio",
-  "url": "articulo.html?id=the-game-awards-2026-ganadores-gta-6-goty"
- },
- {
-  "cat": "musica",
-  "kw": "SHAKIRA",
-  "title": "Las giras que más facturaron en 2026",
-  "text": "Bad Bunny, segundo del mundo con 472 millones; Shakira y Karol G, en el top 10 de Billboard.",
-  "source": "DHDNEWS · Artículo propio",
-  "url": "articulo.html?id=giras-mas-taquilleras-2026-billboard-bad-bunny-shakira"
+  "gancho": "Quevedo anuncia su gira de 17 conciertos"
  },
  {
   "cat": "tele",
-  "kw": "AUDIENCIAS",
-  "title": "Arguiñano dispara El Hormiguero",
-  "text": "15,2 % en el prime time del jueves. 'El perro andaluz' marca un 14 % en La 1 y GH VIP vuelve a perder.",
+  "kw": "WYOMING",
+  "title": "Récord del homenaje a Wyoming",
+  "text": "laSexta Columna logra su mejor dato en dos años: 902.000 espectadores y un 8,3 %. De Viernes lideró con un 13 %.",
   "source": "DHDNEWS · Artículo propio",
-  "url": "articulo.html?id=audiencias-jueves-10-diciembre-arguinano-hormiguero-perro-andaluz"
+  "url": "articulo.html?id=lasexta-columna-wyoming-audiencia-homenaje"
+ },
+ {
+  "cat": "musica",
+  "kw": "HOMBRES G",
+  "title": "Hombres G cierran su gira hoy",
+  "text": "Último concierto de 'Los mejores años de nuestra vida' esta noche a las 21:00 en el Movistar Arena, con las entradas agotadas.",
+  "source": "DHDNEWS · Artículo propio",
+  "url": "articulo.html?id=hombres-g-madrid-movistar-arena-cierre-gira-hoy"
+ },
+ {
+  "cat": "youtube",
+  "kw": "LA VELADA 7",
+  "title": "Ibai confirma a Abby en La Velada 7",
+  "text": "Estará «sí o sí» en la primera Velada de Netflix, aunque Zeling rechazó pelear con ella. Fecha y sede, por anunciar.",
+  "source": "DHDNEWS · Artículo propio",
+  "url": "articulo.html?id=ibai-velada-7-abby-confirmada-netflix"
  },
  {
   "cat": "deportes",
-  "kw": "LALIGA",
-  "title": "Jornada 16: horarios y TV",
-  "text": "Málaga-Barça el sábado a las 18:30 y Real Madrid-Osasuna el domingo a las 21:00.",
+  "kw": "SELECCION",
+  "title": "La docuserie del Mundial, ya en Prime",
+  "text": "'Un equipo llamado España: campeones del mundo': 4 capítulos con imágenes inéditas hasta el gol de Ferran Torres.",
   "source": "DHDNEWS · Artículo propio",
-  "url": "articulo.html?id=laliga-jornada-16-horarios-tv-malaga-barcelona-real-madrid"
+  "url": "articulo.html?id=un-equipo-llamado-espana-campeones-del-mundo-prime-video"
  }
 ]
