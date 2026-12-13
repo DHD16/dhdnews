@@ -1,44 +1,7 @@
 [
- {
-  "cat": "musica",
-  "kw": "QUEVEDO",
-  "title": "Quevedo se va de gira por América",
-  "text": "El Baifo Tour LATAM 2027: 17 conciertos en 11 países, del 25 de abril en Montevideo al 5 de diciembre en Ciudad de México.",
-  "source": "DHDNEWS · Artículo propio",
-  "url": "articulo.html?id=quevedo-el-baifo-tour-latinoamerica-2027-fechas",
-  "destacada": true,
-  "gancho": "Quevedo anuncia su gira de 17 conciertos"
- },
- {
-  "cat": "tele",
-  "kw": "WYOMING",
-  "title": "Récord del homenaje a Wyoming",
-  "text": "laSexta Columna logra su mejor dato en dos años: 902.000 espectadores y un 8,3 %. De Viernes lideró con un 13 %.",
-  "source": "DHDNEWS · Artículo propio",
-  "url": "articulo.html?id=lasexta-columna-wyoming-audiencia-homenaje"
- },
- {
-  "cat": "musica",
-  "kw": "HOMBRES G",
-  "title": "Hombres G cierran su gira hoy",
-  "text": "Último concierto de 'Los mejores años de nuestra vida' esta noche a las 21:00 en el Movistar Arena, con las entradas agotadas.",
-  "source": "DHDNEWS · Artículo propio",
-  "url": "articulo.html?id=hombres-g-madrid-movistar-arena-cierre-gira-hoy"
- },
- {
-  "cat": "youtube",
-  "kw": "LA VELADA 7",
-  "title": "Ibai confirma a Abby en La Velada 7",
-  "text": "Estará «sí o sí» en la primera Velada de Netflix, aunque Zeling rechazó pelear con ella. Fecha y sede, por anunciar.",
-  "source": "DHDNEWS · Artículo propio",
-  "url": "articulo.html?id=ibai-velada-7-abby-confirmada-netflix"
- },
- {
-  "cat": "deportes",
-  "kw": "SELECCION",
-  "title": "La docuserie del Mundial, ya en Prime",
-  "text": "'Un equipo llamado España: campeones del mundo': 4 capítulos con imágenes inéditas hasta el gol de Ferran Torres.",
-  "source": "DHDNEWS · Artículo propio",
-  "url": "articulo.html?id=un-equipo-llamado-espana-campeones-del-mundo-prime-video"
- }
+{"cat":"youtube","kw":"Rubius","title":"Rubius revoluciona Buenos Aires","text":"El Rubius vuelve a Argentina nueve años después para el festival Generación, que cierra hoy con TheGrefg.","source":"DHDNEWS · Artículo propio","url":"articulo.html?id=rubius-generacion-buenos-aires-festival-streamers","destacada":true,"gancho":"Rubius y TheGrefg llegan a Argentina"},
+{"cat":"deportes","kw":"Barcelona","title":"El Barça golea 0-6 en Málaga","text":"Dobletes de Fermín y Gabriel Jesus: el líder se va a 11 puntos del Madrid, que juega hoy con Osasuna.","source":"DHDNEWS · Artículo propio","url":"articulo.html?id=malaga-barcelona-0-6-laliga-jornada-16"},
+{"cat":"musica","kw":"Alejandro Sanz","title":"Alejandro Sanz suma otra fecha en Chile","text":"Segundo concierto el 4 de marzo de 2027 en el Santander Arena de Santiago, con su gira '¿Y ahora qué+?'.","source":"DHDNEWS · Artículo propio","url":"articulo.html?id=alejandro-sanz-chile-2027-santander-arena-entradas"},
+{"cat":"tele","kw":"La Voz","title":"La Voz ya tiene finalistas","text":"Cinco voces se juegan el título el viernes 18 en Antena 3, con Pablo Alborán y Manuel Carrasco de invitados.","source":"DHDNEWS · Artículo propio","url":"articulo.html?id=la-voz-2026-final-18-diciembre-finalistas"},
+{"cat":"musica","kw":"Cris Lora","title":"Cris Lora estrena 'Famosa'","text":"La ganadora de OT 2025 canta con humor sobre cómo le ha cambiado la vida la fama.","source":"DHDNEWS · Artículo propio","url":"articulo.html?id=cris-lora-famosa-nuevo-single"}
 ]
