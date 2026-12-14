@@ -1,7 +1,44 @@
 [
-{"cat":"youtube","kw":"Rubius","title":"Rubius revoluciona Buenos Aires","text":"El Rubius vuelve a Argentina nueve años después para el festival Generación, que cierra hoy con TheGrefg.","source":"DHDNEWS · Artículo propio","url":"articulo.html?id=rubius-generacion-buenos-aires-festival-streamers","destacada":true,"gancho":"Rubius y TheGrefg llegan a Argentina"},
-{"cat":"deportes","kw":"Barcelona","title":"El Barça golea 0-6 en Málaga","text":"Dobletes de Fermín y Gabriel Jesus: el líder se va a 11 puntos del Madrid, que juega hoy con Osasuna.","source":"DHDNEWS · Artículo propio","url":"articulo.html?id=malaga-barcelona-0-6-laliga-jornada-16"},
-{"cat":"musica","kw":"Alejandro Sanz","title":"Alejandro Sanz suma otra fecha en Chile","text":"Segundo concierto el 4 de marzo de 2027 en el Santander Arena de Santiago, con su gira '¿Y ahora qué+?'.","source":"DHDNEWS · Artículo propio","url":"articulo.html?id=alejandro-sanz-chile-2027-santander-arena-entradas"},
-{"cat":"tele","kw":"La Voz","title":"La Voz ya tiene finalistas","text":"Cinco voces se juegan el título el viernes 18 en Antena 3, con Pablo Alborán y Manuel Carrasco de invitados.","source":"DHDNEWS · Artículo propio","url":"articulo.html?id=la-voz-2026-final-18-diciembre-finalistas"},
-{"cat":"musica","kw":"Cris Lora","title":"Cris Lora estrena 'Famosa'","text":"La ganadora de OT 2025 canta con humor sobre cómo le ha cambiado la vida la fama.","source":"DHDNEWS · Artículo propio","url":"articulo.html?id=cris-lora-famosa-nuevo-single"}
+ {
+  "cat": "musica",
+  "kw": "BENIDORM FEST",
+  "title": "Benidorm Fest: las 18 canciones, mañana",
+  "text": "RTVE publica el martes a las 15:00 los adelantos de 20 segundos de los 18 temas; completos, el jueves 17.",
+  "source": "DHDNEWS · Artículo propio",
+  "url": "articulo.html?id=benidorm-fest-2027-adelantos-canciones-manana-hora",
+  "destacada": true,
+  "gancho": "Mañana suenan las 18 del Benidorm Fest"
+ },
+ {
+  "cat": "deportes",
+  "kw": "REAL MADRID",
+  "title": "Real Madrid 5-0 Osasuna en el Bernabéu",
+  "text": "Mbappé, Bernardo, Güler, Vinícius y Espí firman la goleada; el Madrid sigue a 8 puntos del Barça.",
+  "source": "DHDNEWS · Artículo propio",
+  "url": "articulo.html?id=real-madrid-osasuna-5-0-laliga-jornada-16"
+ },
+ {
+  "cat": "tele",
+  "kw": "AUDIENCIAS",
+  "title": "Indiana Jones arrasa y GH VIP cae al 8,6 %",
+  "text": "La 1 gana el domingo con un 11,4 % y Cachitos marca máximo de temporada.",
+  "source": "DHDNEWS · Artículo propio",
+  "url": "articulo.html?id=audiencias-domingo-13-diciembre-indiana-jones-gh-vip"
+ },
+ {
+  "cat": "musica",
+  "kw": "SERKO",
+  "title": "Serko cierra su gira en Vistalegre",
+  "text": "Fin de la gira 125 Km en Madrid con Orone, Jeney y Sosad.97 como invitados.",
+  "source": "DHDNEWS · Artículo propio",
+  "url": "articulo.html?id=serko-vistalegre-fin-gira-125-km"
+ },
+ {
+  "cat": "gaming",
+  "kw": "COMMANDOS",
+  "title": "Commandos Origins llega a Switch 2",
+  "text": "Sale el 15 de diciembre por 59,99 euros con controles de ratón Joy-Con 2; Silver Palace, gratis.",
+  "source": "DHDNEWS · Artículo propio",
+  "url": "articulo.html?id=commandos-origins-switch-2-lanzamientos-semana-14-diciembre"
+ }
 ]
