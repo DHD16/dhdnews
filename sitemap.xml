@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://dhd16.github.io/dhdnews/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -39,6 +39,12 @@
   <url>
     <loc>https://dhd16.github.io/dhdnews/noticia/ana-mena-omoda-campana-yo-de-10-anos.html</loc>
     <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dhd16.github.io/dhdnews/noticia/anuel-aa-real-hasta-la-muerte-ii-numero-1-espana.html</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -247,6 +253,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://dhd16.github.io/dhdnews/noticia/el-escondite-audiencia-en-tierra-lejana-lunes-14.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://dhd16.github.io/dhdnews/noticia/el-escondite-audiencias-estreno-la-1-honesty-house.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
@@ -267,6 +279,12 @@
   <url>
     <loc>https://dhd16.github.io/dhdnews/noticia/en-tierra-lejana-audiencias-cena-de-los-idiotas.html</loc>
     <lastmod>2026-11-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dhd16.github.io/dhdnews/noticia/epic-games-skull-and-bones-gratis-juegos-misteriosos.html</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -553,6 +571,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://dhd16.github.io/dhdnews/noticia/rosalia-lux-tour-prime-video-estreno-25-diciembre.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://dhd16.github.io/dhdnews/noticia/rosalia-masterpiece-of-the-decade-variety-hitmakers.html</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
@@ -645,6 +669,12 @@
   <url>
     <loc>https://dhd16.github.io/dhdnews/noticia/xbox-game-pass-diciembre-2026-juegos.html</loc>
     <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dhd16.github.io/dhdnews/noticia/zaragoza-barcelona-copa-del-rey-hora-tv-dieciseisavos.html</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

@@ -1,44 +1,7 @@
 [
- {
-  "cat": "musica",
-  "kw": "BENIDORM FEST",
-  "title": "Benidorm Fest: las 18 canciones, mañana",
-  "text": "RTVE publica el martes a las 15:00 los adelantos de 20 segundos de los 18 temas; completos, el jueves 17.",
-  "source": "DHDNEWS · Artículo propio",
-  "url": "articulo.html?id=benidorm-fest-2027-adelantos-canciones-manana-hora",
-  "destacada": true,
-  "gancho": "Mañana suenan las 18 del Benidorm Fest"
- },
- {
-  "cat": "deportes",
-  "kw": "REAL MADRID",
-  "title": "Real Madrid 5-0 Osasuna en el Bernabéu",
-  "text": "Mbappé, Bernardo, Güler, Vinícius y Espí firman la goleada; el Madrid sigue a 8 puntos del Barça.",
-  "source": "DHDNEWS · Artículo propio",
-  "url": "articulo.html?id=real-madrid-osasuna-5-0-laliga-jornada-16"
- },
- {
-  "cat": "tele",
-  "kw": "AUDIENCIAS",
-  "title": "Indiana Jones arrasa y GH VIP cae al 8,6 %",
-  "text": "La 1 gana el domingo con un 11,4 % y Cachitos marca máximo de temporada.",
-  "source": "DHDNEWS · Artículo propio",
-  "url": "articulo.html?id=audiencias-domingo-13-diciembre-indiana-jones-gh-vip"
- },
- {
-  "cat": "musica",
-  "kw": "SERKO",
-  "title": "Serko cierra su gira en Vistalegre",
-  "text": "Fin de la gira 125 Km en Madrid con Orone, Jeney y Sosad.97 como invitados.",
-  "source": "DHDNEWS · Artículo propio",
-  "url": "articulo.html?id=serko-vistalegre-fin-gira-125-km"
- },
- {
-  "cat": "gaming",
-  "kw": "COMMANDOS",
-  "title": "Commandos Origins llega a Switch 2",
-  "text": "Sale el 15 de diciembre por 59,99 euros con controles de ratón Joy-Con 2; Silver Palace, gratis.",
-  "source": "DHDNEWS · Artículo propio",
-  "url": "articulo.html?id=commandos-origins-switch-2-lanzamientos-semana-14-diciembre"
- }
+ {"cat":"musica","kw":"Rosalía","title":"Rosalía estrena su LUX Tour en Prime Video","text":"La película del concierto de Miami llega el 25 de diciembre a Prime Video, Amazon Music y Twitch.","source":"DHDNEWS · Artículo propio","url":"articulo.html?id=rosalia-lux-tour-prime-video-estreno-25-diciembre","destacada":true,"gancho":"Rosalía lleva su gira LUX a Prime Video"},
+ {"cat":"deportes","kw":"Copa del Rey","title":"Zaragoza-Barça hoy a las 21:00 en La 1","text":"El Barça debuta en la Copa ante el líder de Primera Federación, invicto desde agosto.","source":"DHDNEWS · Artículo propio","url":"articulo.html?id=zaragoza-barcelona-copa-del-rey-hora-tv-dieciseisavos"},
+ {"cat":"musica","kw":"Anuel AA","title":"Anuel AA, número 1 de discos en España","text":"'Real hasta la muerte II' sube al primer puesto de Promusicae y adelanta a Ultraligera.","source":"DHDNEWS · Artículo propio","url":"articulo.html?id=anuel-aa-real-hasta-la-muerte-ii-numero-1-espana"},
+ {"cat":"tele","kw":"El escondite","title":"El escondite pierde por primera vez","text":"El concurso de La 1 cae al 10,8 % y 'En tierra lejana' le quita el liderato del lunes.","source":"DHDNEWS · Artículo propio","url":"articulo.html?id=el-escondite-audiencia-en-tierra-lejana-lunes-14"},
+ {"cat":"gaming","kw":"Epic Games","title":"Skull and Bones, gratis hasta el jueves","text":"Epic regala el juego de piratas de Ubisoft y el 17 vuelven los juegos misteriosos diarios.","source":"DHDNEWS · Artículo propio","url":"articulo.html?id=epic-games-skull-and-bones-gratis-juegos-misteriosos"}
 ]
