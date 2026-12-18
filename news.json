@@ -2,7 +2,7 @@
  {
   "cat": "musica",
   "kw": "Álvaro de Luna",
-  "title": "Álvaro de Luna estrena 'azulejos' en 360",
+  "title": "Álvaro de Luna estrena 'azulejos'",
   "text": "Presentó anoche su nuevo disco en Starlite Madrid con el público rodeando el escenario. Gira 2027: 11 salas desde febrero.",
   "source": "DHDNEWS · Artículo propio",
   "url": "articulo.html?id=alvaro-de-luna-starlite-madrid-360-azulejos-gira-2027",
@@ -11,34 +11,34 @@
  },
  {
   "cat": "musica",
-  "kw": "Pablo Alborán",
-  "title": "Alborán lanza 'Sinfónico' mañana",
-  "text": "Lo presentó anoche en El Hormiguero: sus éxitos grabados en Abbey Road con más de 200 músicos. Sale el viernes 18.",
+  "kw": "Dellafuente",
+  "title": "Dellafuente llena 5 Movistar Arena",
+  "text": "Cinco conciertos en tres días en Madrid (17-19 de septiembre de 2027), con dos pases el sábado y el domingo. Entradas vendidas en una hora.",
   "source": "DHDNEWS · Artículo propio",
-  "url": "articulo.html?id=pablo-alboran-sinfonico-disco-18-diciembre-hormiguero"
+  "url": "articulo.html?id=dellafuente-cinco-conciertos-movistar-arena-2027-entradas"
+ },
+ {
+  "cat": "tele",
+  "kw": "La Voz",
+  "title": "La Voz 2026 elige ganador esta noche",
+  "text": "Final hoy a las 22:00 en Antena 3: cinco finalistas, duetos con Fonsi, Carrasco y Niña Pastori, y Pablo Alborán abriendo la gala.",
+  "source": "DHDNEWS · Artículo propio",
+  "url": "articulo.html?id=la-voz-2026-final-hoy-hora-finalistas-invitados"
  },
  {
   "cat": "musica",
-  "kw": "Vanesa Martín",
-  "title": "Vanesa Martín anuncia gira 2027",
-  "text": "Nuevo disco y 11 fechas en España, con Movistar Arena el 6 de noviembre. Venta general hoy a las 13:00.",
+  "kw": "Benidorm Fest",
+  "title": "Ya suenan las 18 del Benidorm Fest",
+  "text": "RTVE publica las canciones completas de 2027. Tami Tamako lleva por primera vez el K-pop en español al festival.",
   "source": "DHDNEWS · Artículo propio",
-  "url": "articulo.html?id=vanesa-martin-gira-2027-fechas-entradas"
- },
- {
-  "cat": "gossip",
-  "kw": "China Suárez",
-  "title": "China Suárez e Icardi, padres",
-  "text": "La actriz y el futbolista anuncian en Instagram que esperan su primer hijo juntos.",
-  "source": "DHDNEWS · Artículo propio",
-  "url": "articulo.html?id=china-suarez-icardi-embarazo-anuncio"
+  "url": "articulo.html?id=benidorm-fest-2027-canciones-completas-tami-tamako-static"
  },
  {
   "cat": "deportes",
-  "kw": "Ávila Madrid",
-  "title": "El Madrid debuta hoy en Copa",
-  "text": "Real Ávila-Real Madrid, a las 21:00 en el Adolfo Suárez y por Movistar+ LaLiga.",
+  "kw": "LaLiga",
+  "title": "Barça-Real Sociedad y Dépor-Madrid",
+  "text": "Última jornada de 2026: Barça-Real Sociedad el sábado a las 21:00 y Deportivo-Real Madrid el domingo a las 21:00.",
   "source": "DHDNEWS · Artículo propio",
-  "url": "articulo.html?id=real-avila-real-madrid-copa-del-rey-hora-tv"
+  "url": "articulo.html?id=laliga-jornada-17-horarios-tv-deportivo-real-madrid-barca-real-sociedad"
  }
 ]
