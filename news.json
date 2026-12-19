@@ -1,44 +1,44 @@
 [
- {
-  "cat": "musica",
-  "kw": "Álvaro de Luna",
-  "title": "Álvaro de Luna estrena 'azulejos'",
-  "text": "Presentó anoche su nuevo disco en Starlite Madrid con el público rodeando el escenario. Gira 2027: 11 salas desde febrero.",
-  "source": "DHDNEWS · Artículo propio",
-  "url": "articulo.html?id=alvaro-de-luna-starlite-madrid-360-azulejos-gira-2027",
-  "destacada": true,
-  "gancho": "Álvaro de Luna, en 360 en Starlite"
- },
- {
-  "cat": "musica",
-  "kw": "Dellafuente",
-  "title": "Dellafuente llena 5 Movistar Arena",
-  "text": "Cinco conciertos en tres días en Madrid (17-19 de septiembre de 2027), con dos pases el sábado y el domingo. Entradas vendidas en una hora.",
-  "source": "DHDNEWS · Artículo propio",
-  "url": "articulo.html?id=dellafuente-cinco-conciertos-movistar-arena-2027-entradas"
- },
- {
-  "cat": "tele",
-  "kw": "La Voz",
-  "title": "La Voz 2026 elige ganador esta noche",
-  "text": "Final hoy a las 22:00 en Antena 3: cinco finalistas, duetos con Fonsi, Carrasco y Niña Pastori, y Pablo Alborán abriendo la gala.",
-  "source": "DHDNEWS · Artículo propio",
-  "url": "articulo.html?id=la-voz-2026-final-hoy-hora-finalistas-invitados"
- },
- {
-  "cat": "musica",
-  "kw": "Benidorm Fest",
-  "title": "Ya suenan las 18 del Benidorm Fest",
-  "text": "RTVE publica las canciones completas de 2027. Tami Tamako lleva por primera vez el K-pop en español al festival.",
-  "source": "DHDNEWS · Artículo propio",
-  "url": "articulo.html?id=benidorm-fest-2027-canciones-completas-tami-tamako-static"
- },
- {
-  "cat": "deportes",
-  "kw": "LaLiga",
-  "title": "Barça-Real Sociedad y Dépor-Madrid",
-  "text": "Última jornada de 2026: Barça-Real Sociedad el sábado a las 21:00 y Deportivo-Real Madrid el domingo a las 21:00.",
-  "source": "DHDNEWS · Artículo propio",
-  "url": "articulo.html?id=laliga-jornada-17-horarios-tv-deportivo-real-madrid-barca-real-sociedad"
- }
+  {
+    "cat": "tele",
+    "kw": "La Voz 2026",
+    "title": "Carlos Martínez gana La Voz con Mika",
+    "text": "El onubense de 18 años se impone a Marta Salas en una final que lideró con un 14,2 % y 1,1 millones.",
+    "source": "DHDNEWS · Artículo propio",
+    "url": "articulo.html?id=la-voz-2026-ganador-carlos-martinez-mika",
+    "destacada": true,
+    "gancho": "Mika gana por fin La Voz con Carlos"
+  },
+  {
+    "cat": "deportes",
+    "kw": "Barcelona",
+    "title": "Barcelona-Real Sociedad, hoy a las 21:00",
+    "text": "El líder cierra 2026 en el Camp Nou (Movistar LaLiga) con la posible vuelta de Pedri y sin Lamine Yamal.",
+    "source": "DHDNEWS · Artículo propio",
+    "url": "articulo.html?id=barcelona-real-sociedad-hora-tv-hoy-camp-nou"
+  },
+  {
+    "cat": "musica",
+    "kw": "Calamaro",
+    "title": "Calamaro anuncia su gira 2027 en España",
+    "text": "'Bien Servido' pasará por Madrid, Barcelona, Valencia, Jerez, Marbella y más en julio y agosto.",
+    "source": "DHDNEWS · Artículo propio",
+    "url": "articulo.html?id=andres-calamaro-gira-bien-servido-2027-fechas"
+  },
+  {
+    "cat": "gaming",
+    "kw": "PS6",
+    "title": "Sony no tiene prisa por lanzar la PS6",
+    "text": "Su CEO dice que no hace falta forzar un cambio de generación: la PS5 ya supera los 100 millones.",
+    "source": "DHDNEWS · Artículo propio",
+    "url": "articulo.html?id=sony-ps6-totoki-sin-prisa-ps5-100-millones"
+  },
+  {
+    "cat": "musica",
+    "kw": "C. Durante",
+    "title": "Carolina Durante crea su propio festival",
+    "text": "'Al cielo con Carolina Durante': 22 de mayo en Barcelona y 4 de septiembre en Fuenlabrada, desde 50 euros.",
+    "source": "DHDNEWS · Artículo propio",
+    "url": "articulo.html?id=carolina-durante-festival-al-cielo-2027-entradas"
+  }
 ]
