@@ -1,7 +1,44 @@
 [
- {"cat":"musica","kw":"Amaia","title":"Amaia cierra hoy su gira en Barcelona","text":"La navarra se despide esta noche en el Palau Sant Jordi de la etapa de 'Si abro los ojos no es real'.","source":"DHDNEWS · Artículo propio","url":"articulo.html?id=amaia-palau-sant-jordi-fin-gira-hoy","destacada":true,"gancho":"Amaia se despide hoy en el Sant Jordi"},
- {"cat":"gossip","kw":"Tini De Paul","title":"Tini y De Paul ya están casados","text":"Boda en Buenos Aires con 300 invitados y una fiesta inspirada en 'Enredados'.","source":"DHDNEWS · Artículo propio","url":"articulo.html?id=tini-stoessel-rodrigo-de-paul-boda"},
- {"cat":"musica","kw":"Raphael","title":"Raphael cierra su gira con 29 canciones","text":"El de Linares llenó el Movistar Arena en el último concierto del Raphaelísimo Tour.","source":"DHDNEWS · Artículo propio","url":"articulo.html?id=raphael-movistar-arena-cierre-raphaelisimo-tour"},
- {"cat":"youtube","kw":"Ibai","title":"Ibai, el streamer más visto de 2026","text":"35,57 millones de horas vistas en Twitch: supera a Rubius emitiendo casi 400 horas menos.","source":"DHDNEWS · Artículo propio","url":"articulo.html?id=ibai-rubius-horas-vistas-twitch-2026"},
- {"cat":"deportes","kw":"Depor Madrid","title":"Dépor-Real Madrid hoy: hora y TV","text":"A las 21:00 en Riazor y en DAZN. El Madrid está a 11 puntos del Barça.","source":"DHDNEWS · Artículo propio","url":"articulo.html?id=deportivo-real-madrid-hora-tv-riazor"}
+ {
+  "cat": "musica",
+  "kw": "Marc Anthony",
+  "title": "Marc Anthony vuelve a España en 2027",
+  "text": "Seis conciertos en julio, de Cádiz a Madrid. Cinco salen a la venta hoy a las 12:00.",
+  "source": "DHDNEWS · Artículo propio",
+  "url": "articulo.html?id=marc-anthony-espana-2027-fechas-entradas",
+  "destacada": true,
+  "gancho": "Marc Anthony: entradas hoy a las 12:00"
+ },
+ {
+  "cat": "tele",
+  "kw": "Lotería",
+  "title": "Lotería de Navidad: hora y dónde verla",
+  "text": "Mañana a las 9:00 en el Teatro Real. La 1 abre su especial a las 8:00.",
+  "source": "DHDNEWS · Artículo propio",
+  "url": "articulo.html?id=loteria-navidad-2026-hora-donde-ver-tv-premios"
+ },
+ {
+  "cat": "musica",
+  "kw": "Quevedo",
+  "title": "Quevedo y mvrk, 1 y 2 en Spotify",
+  "text": "'Otro Hotel' y 'YES' debutan en lo más alto del Top 50 de España.",
+  "source": "DHDNEWS · Artículo propio",
+  "url": "articulo.html?id=quevedo-mvrk-otro-hotel-numero-1-spotify-espana"
+ },
+ {
+  "cat": "deportes",
+  "kw": "Mbappé",
+  "title": "Dépor 0-3 Madrid: doblete de Mbappé",
+  "text": "Bellingham marcó el tercero en Riazor. El Barça sigue líder, a ocho puntos.",
+  "source": "DHDNEWS · Artículo propio",
+  "url": "articulo.html?id=deportivo-real-madrid-0-3-mbappe-doblete-riazor"
+ },
+ {
+  "cat": "tele",
+  "kw": "Gonzo",
+  "title": "Gonzo se despide de Salvados",
+  "text": "Tras siete años deja el programa y en enero salta a El intermedio.",
+  "source": "DHDNEWS · Artículo propio",
+  "url": "articulo.html?id=gonzo-deja-salvados-audiencia-el-intermedio-enero"
+ }
 ]
