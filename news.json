@@ -1,44 +1,44 @@
 [
  {
-  "cat": "musica",
-  "kw": "Marc Anthony",
-  "title": "Marc Anthony vuelve a España en 2027",
-  "text": "Seis conciertos en julio, de Cádiz a Madrid. Cinco salen a la venta hoy a las 12:00.",
+  "cat": "tele",
+  "kw": "Gordo 11076",
+  "title": "El Gordo de Navidad es el 11.076",
+  "text": "Paga 400.000 euros al décimo y se ha vendido en Aranda de Duero, Cádiz, Málaga y Plasencia.",
   "source": "DHDNEWS · Artículo propio",
-  "url": "articulo.html?id=marc-anthony-espana-2027-fechas-entradas",
+  "url": "articulo.html?id=loteria-navidad-2026-gordo-11076-donde-ha-tocado",
   "destacada": true,
-  "gancho": "Marc Anthony: entradas hoy a las 12:00"
- },
- {
-  "cat": "tele",
-  "kw": "Lotería",
-  "title": "Lotería de Navidad: hora y dónde verla",
-  "text": "Mañana a las 9:00 en el Teatro Real. La 1 abre su especial a las 8:00.",
-  "source": "DHDNEWS · Artículo propio",
-  "url": "articulo.html?id=loteria-navidad-2026-hora-donde-ver-tv-premios"
+  "gancho": "El Gordo de Navidad: el 11.076"
  },
  {
   "cat": "musica",
-  "kw": "Quevedo",
-  "title": "Quevedo y mvrk, 1 y 2 en Spotify",
-  "text": "'Otro Hotel' y 'YES' debutan en lo más alto del Top 50 de España.",
+  "kw": "Raphael",
+  "title": "Raphael anuncia su Tour 2027",
+  "text": "Nueve conciertos en ocho ciudades, de la Maestranza de Sevilla a dos noches en Madrid.",
   "source": "DHDNEWS · Artículo propio",
-  "url": "articulo.html?id=quevedo-mvrk-otro-hotel-numero-1-spotify-espana"
+  "url": "articulo.html?id=raphael-tour-2027-fechas-entradas"
  },
  {
-  "cat": "deportes",
-  "kw": "Mbappé",
-  "title": "Dépor 0-3 Madrid: doblete de Mbappé",
-  "text": "Bellingham marcó el tercero en Riazor. El Barça sigue líder, a ocho puntos.",
+  "cat": "gossip",
+  "kw": "Luisito",
+  "title": "Luisito Comunica se compromete",
+  "text": "El youtuber y Ary Tenorio anuncian su boda tras seis años juntos, con pedida en Japón.",
   "source": "DHDNEWS · Artículo propio",
-  "url": "articulo.html?id=deportivo-real-madrid-0-3-mbappe-doblete-riazor"
+  "url": "articulo.html?id=luisito-comunica-ary-tenorio-compromiso"
  },
  {
-  "cat": "tele",
-  "kw": "Gonzo",
-  "title": "Gonzo se despide de Salvados",
-  "text": "Tras siete años deja el programa y en enero salta a El intermedio.",
+  "cat": "musica",
+  "kw": "Bisbal",
+  "title": "Bisbal, en Alcalá: entradas hoy",
+  "text": "Actuará el 17 de septiembre de 2027 en la Huerta del Obispo. Venta general a las 12:00.",
   "source": "DHDNEWS · Artículo propio",
-  "url": "articulo.html?id=gonzo-deja-salvados-audiencia-el-intermedio-enero"
+  "url": "articulo.html?id=david-bisbal-alcala-de-henares-muralla-2027-entradas"
+ },
+ {
+  "cat": "gaming",
+  "kw": "PS Store",
+  "title": "Ofertas de Navidad en PS Store",
+  "text": "Hasta un 75 % en juegos de PS5 y PS4 hasta el 21 de enero, con 007 First Light y FC 27.",
+  "source": "DHDNEWS · Artículo propio",
+  "url": "articulo.html?id=playstation-store-ofertas-navidad-2026"
  }
 ]
