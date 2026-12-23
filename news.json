@@ -1,44 +1,44 @@
 [
  {
-  "cat": "tele",
-  "kw": "Gordo 11076",
-  "title": "El Gordo de Navidad es el 11.076",
-  "text": "Paga 400.000 euros al décimo y se ha vendido en Aranda de Duero, Cádiz, Málaga y Plasencia.",
+  "cat": "musica",
+  "kw": "Mad Cool",
+  "title": "Mad Cool 2027: The Strokes y Tame Impala",
+  "text": "71 artistas del 7 al 10 de julio en Iberdrola Music, con gradas gratis y abono desde 230 €.",
   "source": "DHDNEWS · Artículo propio",
-  "url": "articulo.html?id=loteria-navidad-2026-gordo-11076-donde-ha-tocado",
+  "url": "articulo.html?id=mad-cool-2027-cartel-entradas",
   "destacada": true,
-  "gancho": "El Gordo de Navidad: el 11.076"
+  "gancho": "Especial: carteles de festivales 2027"
  },
  {
   "cat": "musica",
-  "kw": "Raphael",
-  "title": "Raphael anuncia su Tour 2027",
-  "text": "Nueve conciertos en ocho ciudades, de la Maestranza de Sevilla a dos noches en Madrid.",
+  "kw": "Primavera",
+  "title": "Primavera Sound 2027, cartel por días",
+  "text": "Doechii, Phoebe Bridgers y Massive Attack, del 2 al 6 de junio en el Fòrum por su 25 aniversario.",
   "source": "DHDNEWS · Artículo propio",
-  "url": "articulo.html?id=raphael-tour-2027-fechas-entradas"
- },
- {
-  "cat": "gossip",
-  "kw": "Luisito",
-  "title": "Luisito Comunica se compromete",
-  "text": "El youtuber y Ary Tenorio anuncian su boda tras seis años juntos, con pedida en Japón.",
-  "source": "DHDNEWS · Artículo propio",
-  "url": "articulo.html?id=luisito-comunica-ary-tenorio-compromiso"
+  "url": "articulo.html?id=primavera-sound-2027-cartel-por-dias"
  },
  {
   "cat": "musica",
-  "kw": "Bisbal",
-  "title": "Bisbal, en Alcalá: entradas hoy",
-  "text": "Actuará el 17 de septiembre de 2027 en la Huerta del Obispo. Venta general a las 12:00.",
+  "kw": "BBK Live",
+  "title": "BBK Live 2027: The xx, Pixies y Vetusta",
+  "text": "Cartel por días del 8 al 10 de julio en Kobetamendi; entradas de día a 79 € hasta el 12 de enero.",
   "source": "DHDNEWS · Artículo propio",
-  "url": "articulo.html?id=david-bisbal-alcala-de-henares-muralla-2027-entradas"
+  "url": "articulo.html?id=bbk-live-2027-cartel-por-dias"
  },
  {
-  "cat": "gaming",
-  "kw": "PS Store",
-  "title": "Ofertas de Navidad en PS Store",
-  "text": "Hasta un 75 % en juegos de PS5 y PS4 hasta el 21 de enero, con 007 First Light y FC 27.",
+  "cat": "musica",
+  "kw": "Son do Camino",
+  "title": "Robbie Williams, a O Son do Camiño",
+  "text": "Con QOTSA y Morat, del 17 al 19 de junio en el Monte do Gozo; abonos desde 79 €.",
   "source": "DHDNEWS · Artículo propio",
-  "url": "articulo.html?id=playstation-store-ofertas-navidad-2026"
+  "url": "articulo.html?id=o-son-do-camino-2027-cartel"
+ },
+ {
+  "cat": "musica",
+  "kw": "Bigsound",
+  "title": "Bigsound 2027: Becky G y Luis Fonsi",
+  "text": "Con Siloé, Carolina Durante y Juan Magán, el 18 y 19 de junio en Torrent.",
+  "source": "DHDNEWS · Artículo propio",
+  "url": "articulo.html?id=bigsound-2027-cartel-valencia"
  }
 ]
