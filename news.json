@@ -1,44 +1,44 @@
 [
  {
   "cat": "musica",
-  "kw": "Mad Cool",
-  "title": "Mad Cool 2027: The Strokes y Tame Impala",
-  "text": "71 artistas del 7 al 10 de julio en Iberdrola Music, con gradas gratis y abono desde 230 €.",
+  "kw": "Raphael",
+  "title": "Raphael abre la Nochebuena de La 1",
+  "text": "Especial 'Yo sigo siendo aquel' con Ana Belén, Melendi y Bisbal tras 'Telepasión' (21:15). Cierra Camilo.",
   "source": "DHDNEWS · Artículo propio",
-  "url": "articulo.html?id=mad-cool-2027-cartel-entradas",
+  "url": "articulo.html?id=raphael-camilo-nochebuena-la-1-hora-invitados",
   "destacada": true,
-  "gancho": "Especial: carteles de festivales 2027"
+  "gancho": "Raphael, Bisbal y Melendi, esta noche"
+ },
+ {
+  "cat": "tele",
+  "kw": "Nochebuena TV",
+  "title": "Qué ver hoy en TV en Nochebuena",
+  "text": "Mensaje del Rey a las 21:00, 'First Dates', 'Tu cara me suena' y 'El Intermedio Christmas'.",
+  "source": "DHDNEWS · Artículo propio",
+  "url": "articulo.html?id=programacion-tv-nochebuena-2026-que-ver-cadenas"
  },
  {
   "cat": "musica",
-  "kw": "Primavera",
-  "title": "Primavera Sound 2027, cartel por días",
-  "text": "Doechii, Phoebe Bridgers y Massive Attack, del 2 al 6 de junio en el Fòrum por su 25 aniversario.",
+  "kw": "Los Planetas",
+  "title": "Los Planetas: gira 2027 y disco nuevo",
+  "text": "'Amores imposibles en el capitalismo' sale el 29 de enero; gira desde el 7 de febrero en Sevilla.",
   "source": "DHDNEWS · Artículo propio",
-  "url": "articulo.html?id=primavera-sound-2027-cartel-por-dias"
+  "url": "articulo.html?id=los-planetas-gira-2027-fechas-disco"
  },
  {
-  "cat": "musica",
-  "kw": "BBK Live",
-  "title": "BBK Live 2027: The xx, Pixies y Vetusta",
-  "text": "Cartel por días del 8 al 10 de julio en Kobetamendi; entradas de día a 79 € hasta el 12 de enero.",
+  "cat": "deportes",
+  "kw": "Boxing Day",
+  "title": "Boxing Day: 7 partidos de Premier",
+  "text": "Sábado 26: Hull-Liverpool a las 18:30 y Newcastle-City a las 21:00, en DAZN.",
   "source": "DHDNEWS · Artículo propio",
-  "url": "articulo.html?id=bbk-live-2027-cartel-por-dias"
+  "url": "articulo.html?id=boxing-day-2026-premier-horarios-tv"
  },
  {
-  "cat": "musica",
-  "kw": "Son do Camino",
-  "title": "Robbie Williams, a O Son do Camiño",
-  "text": "Con QOTSA y Morat, del 17 al 19 de junio en el Monte do Gozo; abonos desde 79 €.",
+  "cat": "gaming",
+  "kw": "RE Requiem",
+  "title": "Resident Evil Requiem: reservas del DLC",
+  "text": "'Echoes of Spencer', precuela en Raccoon City, llega el 19 de marzo de 2027.",
   "source": "DHDNEWS · Artículo propio",
-  "url": "articulo.html?id=o-son-do-camino-2027-cartel"
- },
- {
-  "cat": "musica",
-  "kw": "Bigsound",
-  "title": "Bigsound 2027: Becky G y Luis Fonsi",
-  "text": "Con Siloé, Carolina Durante y Juan Magán, el 18 y 19 de junio en Torrent.",
-  "source": "DHDNEWS · Artículo propio",
-  "url": "articulo.html?id=bigsound-2027-cartel-valencia"
+  "url": "articulo.html?id=resident-evil-requiem-echoes-of-spencer-reservas"
  }
 ]
