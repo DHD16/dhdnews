@@ -1,44 +1,7 @@
 [
- {
-  "cat": "musica",
-  "kw": "Raphael",
-  "title": "Raphael abre la Nochebuena de La 1",
-  "text": "Especial 'Yo sigo siendo aquel' con Ana Belén, Melendi y Bisbal tras 'Telepasión' (21:15). Cierra Camilo.",
-  "source": "DHDNEWS · Artículo propio",
-  "url": "articulo.html?id=raphael-camilo-nochebuena-la-1-hora-invitados",
-  "destacada": true,
-  "gancho": "Raphael, Bisbal y Melendi, esta noche"
- },
- {
-  "cat": "tele",
-  "kw": "Nochebuena TV",
-  "title": "Qué ver hoy en TV en Nochebuena",
-  "text": "Mensaje del Rey a las 21:00, 'First Dates', 'Tu cara me suena' y 'El Intermedio Christmas'.",
-  "source": "DHDNEWS · Artículo propio",
-  "url": "articulo.html?id=programacion-tv-nochebuena-2026-que-ver-cadenas"
- },
- {
-  "cat": "musica",
-  "kw": "Los Planetas",
-  "title": "Los Planetas: gira 2027 y disco nuevo",
-  "text": "'Amores imposibles en el capitalismo' sale el 29 de enero; gira desde el 7 de febrero en Sevilla.",
-  "source": "DHDNEWS · Artículo propio",
-  "url": "articulo.html?id=los-planetas-gira-2027-fechas-disco"
- },
- {
-  "cat": "deportes",
-  "kw": "Boxing Day",
-  "title": "Boxing Day: 7 partidos de Premier",
-  "text": "Sábado 26: Hull-Liverpool a las 18:30 y Newcastle-City a las 21:00, en DAZN.",
-  "source": "DHDNEWS · Artículo propio",
-  "url": "articulo.html?id=boxing-day-2026-premier-horarios-tv"
- },
- {
-  "cat": "gaming",
-  "kw": "RE Requiem",
-  "title": "Resident Evil Requiem: reservas del DLC",
-  "text": "'Echoes of Spencer', precuela en Raccoon City, llega el 19 de marzo de 2027.",
-  "source": "DHDNEWS · Artículo propio",
-  "url": "articulo.html?id=resident-evil-requiem-echoes-of-spencer-reservas"
- }
+ {"cat":"musica","kw":"Rosalía","title":"La película del LUX Tour ya se puede ver","text":"La película del concierto de Rosalía en Miami llegó esta madrugada a Prime Video, Amazon Music y, gratis, a Twitch.","source":"DHDNEWS · Artículo propio","url":"articulo.html?id=rosalia-lux-tour-pelicula-prime-video-twitch","destacada":true,"gancho":"Rosalía estrena su peli por Navidad"},
+ {"cat":"musica","kw":"Juanjo Bona","title":"Juanjo Bona anuncia su 'Rasmia Tour' 2027","text":"Vigo, Madrid, Santurtzi, Tarragona, Zaragoza y Barcelona: primeras fechas y entradas de su nueva gira.","source":"DHDNEWS · Artículo propio","url":"articulo.html?id=juanjo-bona-rasmia-tour-2027-fechas-entradas"},
+ {"cat":"deportes","kw":"NBA Navidad","title":"NBA de Navidad: 5 partidos desde las 18:00","text":"Knicks-Spurs abre la jornada a las 18:00 y LeBron vuelve a Los Ángeles a las 23:00. Todo en DAZN.","source":"DHDNEWS · Artículo propio","url":"articulo.html?id=nba-navidad-2026-horarios-espana-dazn"},
+ {"cat":"tele","kw":"TV Navidad","title":"Qué ver hoy en la tele el día de Navidad","text":"La 1 estrena en abierto 'Mufasa', La 2 tiene un 'Cifras y letras' especial y laSexta, 'Equipo de investigación'.","source":"DHDNEWS · Artículo propio","url":"articulo.html?id=programacion-tv-navidad-2026-25-diciembre"},
+ {"cat":"gaming","kw":"NBA 2K25","title":"NBA 2K25 apaga su online el 31 de diciembre","text":"Varios juegos desaparecen de Steam, PlayStation y Xbox o cierran sus servidores al acabar el año.","source":"DHDNEWS · Artículo propio","url":"articulo.html?id=juegos-cierran-31-diciembre-2026-nba-2k25-servidores"}
 ]
