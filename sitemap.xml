@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://dhd16.github.io/dhdnews/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -57,6 +57,12 @@
   <url>
     <loc>https://dhd16.github.io/dhdnews/noticia/ana-mena-spotify-equal-live-la-riviera.html</loc>
     <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dhd16.github.io/dhdnews/noticia/ana-torroja-nochevieja-puerta-del-sol-concierto.html</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -277,6 +283,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://dhd16.github.io/dhdnews/noticia/campanadas-nochevieja-2026-cadenas-presentadores-donde.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://dhd16.github.io/dhdnews/noticia/carolina-durante-festival-al-cielo-2027-entradas.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
@@ -315,6 +327,12 @@
   <url>
     <loc>https://dhd16.github.io/dhdnews/noticia/conchita-el-llavero.html</loc>
     <lastmod>2026-11-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dhd16.github.io/dhdnews/noticia/concierto-ano-nuevo-viena-2027-sokhiev-chaminade.html</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -513,6 +531,12 @@
   <url>
     <loc>https://dhd16.github.io/dhdnews/noticia/juegos-cierran-31-diciembre-2026-nba-2k25-servidores.html</loc>
     <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dhd16.github.io/dhdnews/noticia/juegos-enero-2027-metroid-ravenous-until-dawn-2.html</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -747,6 +771,12 @@
   <url>
     <loc>https://dhd16.github.io/dhdnews/noticia/playstation-wrap-up-2026-como-ver-resumen-hora.html</loc>
     <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dhd16.github.io/dhdnews/noticia/premier-league-jornada-18-horarios-dazn.html</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
