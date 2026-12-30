@@ -1,44 +1,7 @@
 [
- {
-  "cat": "tele",
-  "kw": "Campanadas",
-  "title": "Campanadas: quién las da en cada cadena",
-  "text": "La 1 estrena trío con Manuel Carrasco, Pedroche y Chicote repiten en Antena 3 y Telecinco se va a Santiago.",
-  "source": "DHDNEWS · Artículo propio",
-  "url": "articulo.html?id=campanadas-nochevieja-2026-cadenas-presentadores-donde",
-  "destacada": true,
-  "gancho": "Manuel Carrasco contra Pedroche en Sol"
- },
- {
-  "cat": "musica",
-  "kw": "Ana Torroja",
-  "title": "Ana Torroja, gratis en Sol en Nochevieja",
-  "text": "Concierto a las 22:30 antes de las uvas, con 'Un año más' de Mecano. Aforo de 17.500 personas.",
-  "source": "DHDNEWS · Artículo propio",
-  "url": "articulo.html?id=ana-torroja-nochevieja-puerta-del-sol-concierto"
- },
- {
-  "cat": "deportes",
-  "kw": "Premier",
-  "title": "La Premier cierra 2026 con 10 partidos",
-  "text": "Hoy Everton-City a las 21:15; mañana Fulham-Arsenal y Villa-Liverpool. Todos en DAZN.",
-  "source": "DHDNEWS · Artículo propio",
-  "url": "articulo.html?id=premier-league-jornada-18-horarios-dazn"
- },
- {
-  "cat": "musica",
-  "kw": "Viena 2027",
-  "title": "Sokhiev debuta en el Año Nuevo de Viena",
-  "text": "Homenaje a Josef Strauss, primera obra de Chaminade y entradas de hasta 1.320 euros.",
-  "source": "DHDNEWS · Artículo propio",
-  "url": "articulo.html?id=concierto-ano-nuevo-viena-2027-sokhiev-chaminade"
- },
- {
-  "cat": "gaming",
-  "kw": "Juegos enero",
-  "title": "Metroid y Until Dawn 2, el 28 de enero",
-  "text": "Enero de 2027 trae Metroid Ravenous a Switch 2, Until Dawn 2 y Forza Horizon 6 a PS5.",
-  "source": "DHDNEWS · Artículo propio",
-  "url": "articulo.html?id=juegos-enero-2027-metroid-ravenous-until-dawn-2"
- }
+ {"cat":"musica","kw":"Nochevieja","title":"Bisbal, Alborán y Estopa cierran 2026","text":"La Casa de la Música de La 1 reúne a 7 artistas antes de las Campanadas: también Turizo, Abraham Mateo, Judeline y Rodrigo Cuevas.","source":"DHDNEWS · Artículo propio","url":"articulo.html?id=la-casa-de-la-musica-nochevieja-2026-artistas","destacada":true,"gancho":"Bisbal, Alborán y Estopa, antes de las uvas"},
+ {"cat":"tele","kw":"Audiencias","title":"La 1 gana el año por primera vez desde 2011","text":"Cierra 2026 con un 12,8 % frente al 12,5 % de Antena 3. La final del Mundial, la emisión más vista: 14,4 millones.","source":"DHDNEWS · Artículo propio","url":"articulo.html?id=audiencias-2026-la-1-cadena-mas-vista"},
+ {"cat":"deportes","kw":"LaLiga","title":"LaLiga vuelve el 2 de enero: horarios","text":"Rayo-Atlético abre la jornada 18 a las 14:00, el derbi Espanyol-Barça es a las 21:00 y el Madrid recibe al Getafe el domingo.","source":"DHDNEWS · Artículo propio","url":"articulo.html?id=laliga-vuelve-jornada-18-horarios-enero-2027"},
+ {"cat":"gossip","kw":"Bodas 2026","title":"Las bodas de famosos del año","text":"Del sí secreto de Cristiano y Georgina en Cascais a Nieves Álvarez en París y Sandra Barneda en Ávila.","source":"DHDNEWS · Artículo propio","url":"articulo.html?id=bodas-famosos-2026-cristiano-georgina-barneda"},
+ {"cat":"musica","kw":"Discos 2027","title":"Los discos que llegan en 2027","text":"Vetusta Morla, Vega y Ralphie Choo en España; Lana Del Rey, Stevie Wonder y Michael Stipe fuera.","source":"DHDNEWS · Artículo propio","url":"articulo.html?id=discos-mas-esperados-2027-vetusta-morla-vega"}
 ]
