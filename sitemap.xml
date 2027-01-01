@@ -397,12 +397,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://dhd16.github.io/dhdnews/noticia/cristina-pedroche-vestido-campanadas-2027-luz-led.html</loc>
-    <lastmod>2027-01-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://dhd16.github.io/dhdnews/noticia/dangelo-kamikazi-gta-6-cancion.html</loc>
     <lastmod>2026-11-25</lastmod>
     <changefreq>monthly</changefreq>
@@ -819,6 +813,12 @@
   <url>
     <loc>https://dhd16.github.io/dhdnews/noticia/pecos-gira-despedida-2027-fechas-entradas.html</loc>
     <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dhd16.github.io/dhdnews/noticia/pedroche-chicote-sorteo-100000-euros-campanadas-ganador.html</loc>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
