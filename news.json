@@ -1,44 +1,7 @@
 [
- {
-  "cat": "gossip",
-  "kw": "Pedroche",
-  "title": "Las 6 pistas del vestido de Pedroche",
-  "text": "No es de tela, pesa y necesita 4 personas para ponérselo. Esta noche se desvela en las Campanadas de Antena 3.",
-  "source": "DHDNEWS · Artículo propio",
-  "url": "articulo.html?id=cristina-pedroche-vestido-campanadas-2026-pistas",
-  "destacada": true,
-  "gancho": "El vestido de Pedroche: no es de tela"
- },
- {
-  "cat": "musica",
-  "kw": "Abraham Mateo",
-  "title": "Abraham Mateo estrena 'Carita Disney'",
-  "text": "Su nueva canción llega esta noche a La Casa de la Música de La 1. Es el primer adelanto de su disco de 2027.",
-  "source": "DHDNEWS · Artículo propio",
-  "url": "articulo.html?id=abraham-mateo-carita-disney-nochevieja-la-1"
- },
- {
-  "cat": "deportes",
-  "kw": "San Silvestre",
-  "title": "San Silvestre: horarios y dónde verla",
-  "text": "42.000 corredores en Madrid. Las mujeres de élite salen a las 19:55, por primera vez antes que los hombres. En Telemadrid.",
-  "source": "DHDNEWS · Artículo propio",
-  "url": "articulo.html?id=san-silvestre-vallecana-2026-horarios-tv-favoritos"
- },
- {
-  "cat": "musica",
-  "kw": "Karol G",
-  "title": "Karol G reina en Billboard 8 años seguidos",
-  "text": "Número 1 de las artistas latinas del año, solo por detrás de Bad Bunny en la general. Rosalía logra su primer n.º 1 con LUX.",
-  "source": "DHDNEWS · Artículo propio",
-  "url": "articulo.html?id=karol-g-billboard-2026-artista-latina-del-ano"
- },
- {
-  "cat": "gaming",
-  "kw": "PS Plus",
-  "title": "6 juegos dejan PS Plus en enero",
-  "text": "Resident Evil Village y Like a Dragon: Infinite Wealth se van el 19 de enero del catálogo Extra y Premium.",
-  "source": "DHDNEWS · Artículo propio",
-  "url": "articulo.html?id=ps-plus-enero-2027-juegos-que-se-van"
- }
+ {"cat":"gossip","kw":"Pedroche","title":"El vestido de luz de Pedroche","text":"20 luces LED, fibra óptica y más de 200 horas de trabajo: así despidió 2026 en Antena 3 y laSexta.","source":"DHDNEWS · Artículo propio","url":"articulo.html?id=cristina-pedroche-vestido-campanadas-2027-luz-led","destacada":true,"gancho":"Pedroche se ilumina para recibir 2027"},
+ {"cat":"musica","kw":"Ana Mena","title":"Ana Mena anuncia disco para 2027","text":"«En 2027 viene mucha música»: la cantante confirma nuevo álbum en su balance del año.","source":"DHDNEWS · Artículo propio","url":"articulo.html?id=ana-mena-nuevo-disco-2027-balance"},
+ {"cat":"tele","kw":"Campanadas","title":"Así fueron las Campanadas 2027","text":"Trío en La 1, sorteo eterno en Antena 3, Mediaset en Santiago y debut de La Séptima.","source":"DHDNEWS · Artículo propio","url":"articulo.html?id=campanadas-2026-2027-asi-fueron-cadenas"},
+ {"cat":"musica","kw":"Viena 2027","title":"Concierto de Año Nuevo: hoy a las 11:15","text":"Sokhiev debuta en Viena con homenaje a Josef Strauss. En directo en La 1 y RTVE Play.","source":"DHDNEWS · Artículo propio","url":"articulo.html?id=concierto-ano-nuevo-viena-2027-hoy-hora-la-1"},
+ {"cat":"deportes","kw":"San Silvestre","title":"Triplete de Marta García en Vallecas","text":"Tercera victoria seguida, algo inédito, y Gressier gana con la mejor marca europea: 27:05.","source":"DHDNEWS · Artículo propio","url":"articulo.html?id=san-silvestre-vallecana-2026-resultados-marta-garcia-gressier"}
 ]
