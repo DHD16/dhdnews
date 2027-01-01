@@ -64,7 +64,7 @@ def font(name, size):
     return ImageFont.truetype(paths[name], size)
 
 def wrap(draw, text, fnt, maxw):
-    words, lines, cur = text.split(), [], ""
+    words, lines, cur = [w for w in text.replace("\n", " ").split(" ") if w], [], ""  # respeta espacios duros (\u00a0)
     for w in words:
         t = (cur + " " + w).strip()
         if draw.textlength(t, font=fnt) <= maxw: cur = t
